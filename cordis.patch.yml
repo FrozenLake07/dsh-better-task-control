@@ -1,0 +1,21 @@
+- insert:
+    - id: local-better-task-control
+      name: 'dsh-better-task-control'
+      config:
+        memoryEnabled: true
+        quietMinutes: 2
+        memory:
+          maxAgeDays: 30
+          maxRecords: 500
+          maxBytes: 8388608
+        usage:
+          currency: CNY
+          budget: 0
+          budgetAction: finish
+          rates: []
+        balance:
+          enabled: false
+          action: finish
+          reserveCNY: 1
+          reserveUSD: 0.15
+          intervalSeconds: 30

@@ -1,0 +1,23 @@
+{
+  "name": "dsh-better-task-control",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Task controls for DeepSeek Harness with a dedicated settings panel, linked pauses, graceful cleanup, local memos, checkpoint recovery, inactivity alerts, token estimates and optional cost budgets.",
+  "engines": { "dsh": "^0.3.0-rc.2" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "controls.js", "checkpoint.js", "monitor.js", "memory.js", "usage.js", "balance.js", "settings.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "tools/prune.cjs"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

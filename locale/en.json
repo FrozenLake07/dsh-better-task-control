@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Better Task Controls",
+    "description": "Pause or resume tasks and local subagents, continue from checkpoints and finish gracefully. Track token and cost estimates per turn. Open Task control settings from the plugin manager or task menu to configure inactivity alerts, memos and cost controls. Choose whether to finish gracefully or only warn when funds run low. The per-turn budget works independently. Balance checks query the active DeepSeek account or official API when enabled. Review the reason and status of automatic cleanup. Cleanup may use the model and tools. Verify the actual outcome. Force stop cannot undo completed work. Local conversation memos can be reviewed, deleted or disabled. Loaded memos are visible to the model and in logs."
+  }
+}
