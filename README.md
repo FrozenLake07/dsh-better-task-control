@@ -1,5 +1,7 @@
 <div align="center">
 
+**简体中文** | [English](README.en.md)
+
 # 更好的任务控制
 
 ### Better Task Controls
@@ -9,7 +11,7 @@
 [![Version](https://img.shields.io/badge/version-1.0.0-4f46e5?style=flat-square)](#版本说明)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-0.3.0--rc.2-0ea5e9?style=flat-square)](#安装)
 [![Platform](https://img.shields.io/badge/platform-Windows%20Desktop-64748b?style=flat-square)](#安装)
-[![Language](https://img.shields.io/badge/language-中文%20%7C%20English-16a34a?style=flat-square)](#)
+[![Language](https://img.shields.io/badge/language-中文%20%7C%20English-16a34a?style=flat-square)](README.en.md)
 
 </div>
 
